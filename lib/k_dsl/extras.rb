@@ -124,29 +124,6 @@ module KDsl
       @meta_data.clone
     end
 
-    def modify_data(data, opts)
-      return if data.nil?
-
-      # Find more support here
-      # https://api.rubyonrails.org/classes/ActiveSupport/Inflector.html#method-i-underscore
-
-      # # Can these two just go into the modifier config?
-      # data.update(data) { |_k,v| v.upcase }                   if opts.dig(:upcase) == true
-      # data.update(data) { |_k,v| v.downcase }                 if opts.dig(:downcase) == true
-
-      # modify each key and do whatever you like to it
-      modifiers = get_modifiers(opts.dig(:modifiers))
-
-      return if modifiers.length.zero?
-
-      if modifiers.present? && !modifiers.empty?
-        modifiers.each do |modifier_class|
-          modifier = modifier_class.new
-          modifier.modify(data)
-        end
-      end
-    end
-
     def write_json(is_edit: false)
       # output_file = "#{dsl_relative_path}/#{k_key}_#{type}.json"
       # # L.block "write_json #{output_file}"
@@ -196,7 +173,6 @@ module KDsl
     end
 
     def run_structure(**opts)
-
       # L.kv 'run_structure(**opts)', 'GO RICKY'
       # # puts opts
 
