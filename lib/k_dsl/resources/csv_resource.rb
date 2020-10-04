@@ -16,7 +16,7 @@ module KDsl
         CSV.parse(content, headers: true, header_converters: :symbol).each do |row|
           @raw_data << row.to_h
         end
-        add_new_document(infer_document_key, type, '', @raw_data)
+        add_new_document(data: @raw_data)
 
         # @data = KDsl::Util.data.to_struct(@raw_data)
       end
