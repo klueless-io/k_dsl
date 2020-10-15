@@ -24,7 +24,7 @@ RSpec.describe KDsl::Extensions::Writable do
     
           context 'when document not linked to a project' do
             it 'will print a warning log message' do
-              expect(document).to receive(:writable_warn).with('Write As Skipped: Document not linked to a project')
+              expect(document).to receive(:warn).with('Write As Skipped: Document not linked to a project')
               subject
             end
           end
