@@ -1,14 +1,14 @@
 # ------------------------------------------------------------
-# MicroApp: Ruby Commandlet
+# Ruby Commandlet Stories
 # ------------------------------------------------------------
 
-KDsl.stories :{{snake name}} do
+KDsl.document :{{snake name}} do
   s = settings do
-    main_story                    'As a XX, I should be able to , so that I'
+    main_story                    '{{settings.main_story}}'
   end
 
   actions do
-    write_json is_edit: true
+    # write_json is_edit: true
   end
 
   table :stories do
@@ -21,16 +21,10 @@ KDsl.stories :{{snake name}} do
           'Setup guard and unit tests'
         ]
 
-    row 'As a XX, I should be able to , so that I',
+    row 'As a {{settings.avatar}}, I should be able to , so that I',
         []
 
-    # row 'As a Developer, I should be able to , so that I',
-    #     []
-
-    # row 'As a Developer, I should be able to , so that I',
-    #     []
-
-    # row 'As a Developer, I should be able to , so that I',
+    # row 'As a {{settings.avatar}}, I should be able to , so that I',
     #     []
   end
 
