@@ -14,7 +14,7 @@ KDsl.blueprint :{{snake name}} do
     row 'xxx'
   end
 
-  actions do
+  def on_action
     # write_json is_edit: true
   end
 end
