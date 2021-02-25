@@ -1,6 +1,6 @@
 # {{titleize microapp.settings.application}}
 
-> {{microapp.settings.description}}
+> {{safe description}}
 
 {{main_story}}
 

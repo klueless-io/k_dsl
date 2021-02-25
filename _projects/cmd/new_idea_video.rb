@@ -9,6 +9,15 @@ KDsl.document :idea_video do
     # website_slug            :video
     # video_type              :thought
     # video_theme             :appy_dave
+
+    name                    'UX Design Principals'
+    keyword                 :ux_design_principal
+    target_website          :appy_dave
+    definition_subfolder    'idea-video'
+    project_group           :idea_video
+    website_slug            :video
+    video_type              :thought
+    video_theme             :appy_dave
   end
 
   def on_action
