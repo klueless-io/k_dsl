@@ -23,14 +23,14 @@ KDsl.document :usage do
     row :basic_example, 'Basic example', <<~TEXT, ruby: <<~RUBY
       Description for a basic example to be featured in the main README.MD file
     TEXT
-      class SomeRubyExample
+      class SomeRuby
       end
     RUBY
 
     row :sample, 'Simple example', <<~TEXT, ruby: <<~RUBY
         Description for a simple example that shows up in the USAGE.MD
       TEXT
-        class SomeRubyExample
+        class SomeRuby
           def initialize
           end
         end
